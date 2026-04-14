@@ -39,6 +39,11 @@ function deleteUser(index) {
   renderUsers();
 }
 
+function clearAll() {
+  users = [];
+  renderUsers();
+}
+
 document.getElementById("addBtn").addEventListener("click", addUser);
 
 document.getElementById("userInput").addEventListener("keydown", function(e) {
